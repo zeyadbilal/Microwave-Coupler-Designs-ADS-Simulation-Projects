@@ -1,0 +1,27 @@
+<!DOCTYPE Substrate>
+<SubstrateModel>
+    <stack TOP_OF_BOARD_INDEX="4" BAL_TYPE="NONE" SPECIFIED_PURPOSES="" PURPOSE_TREATMENT="USE_ALL_EXCEPT_SPECIFIED" BAL_NUM="0" BOTTOM_OF_BOARD_INDEX="1">
+        <material materialname="AIR" BAL_TYPE="INHERIT" BAL_NUM="0"/>
+        <interface materialname="" thickunit="mil" BAL_TYPE="INHERIT" BAL_NUM="0" thick="0"/>
+        <material materialname="FR_4_Prepreg" thickunit="mil" BAL_TYPE="INHERIT" BAL_NUM="0" thick="14"/>
+        <interface materialname="" thickunit="mil" BAL_TYPE="INHERIT" BAL_NUM="0" thick="0"/>
+        <material materialname="FR_4_Core" thickunit="mil" BAL_TYPE="INHERIT" BAL_NUM="0" thick="28"/>
+        <interface materialname="" thickunit="mil" BAL_TYPE="INHERIT" BAL_NUM="0" thick="0"/>
+        <material materialname="FR_4_Prepreg" thickunit="mil" BAL_TYPE="INHERIT" BAL_NUM="0" thick="14"/>
+        <interface materialname="" thickunit="micron" BAL_TYPE="INHERIT" BAL_NUM="0" thick="0"/>
+        <material materialname="AIR" BAL_TYPE="INHERIT" BAL_NUM="0"/>
+    </stack>
+    <layers>
+        <layer sheet="0" materialname="Copper" pinsOnly="0" thickunit="mil" processRole="1" negative="0" layer="5" subtype="0" angle="90.0" precedence="1" toprough="" bottomrough="" index="0" expand="1" thick="-0.5"/>
+        <layer sheet="0" materialname="" pinsOnly="0" thickunit="mil" processRole="20" negative="0" layer="6" subtype="-1" angle="90.0" precedence="0" toprough="" bottomrough="" index="0" expand="1" thick="-0.1"/>
+        <layer sheet="0" materialname="Copper" pinsOnly="0" thickunit="mil" processRole="1" negative="0" layer="4" subtype="0" angle="90.0" precedence="1" toprough="" bottomrough="" index="1" expand="1" thick="-1"/>
+        <layer sheet="0" materialname="Copper" pinsOnly="0" thickunit="mil" processRole="1" negative="0" layer="3" subtype="0" angle="90.0" precedence="1" toprough="" bottomrough="" index="2" expand="1" thick="1"/>
+        <layer sheet="0" materialname="Copper" pinsOnly="0" thickunit="mil" processRole="1" negative="0" layer="2" subtype="0" angle="90.0" precedence="1" toprough="" bottomrough="" index="3" expand="1" thick="0.5"/>
+        <layer sheet="0" materialname="" pinsOnly="0" thickunit="mil" processRole="20" negative="0" layer="1" subtype="-1" angle="90.0" precedence="0" toprough="" bottomrough="" index="3" expand="1" thick="0.1"/>
+    </layers>
+    <vias>
+        <via materialname="PERFECT_CONDUCTOR" processRole="4" platingenabled="0" layer="8" subtype="0" platingthicknessunit="micron" precedence="0" index2="2" platingdielectricmaterial="AIR" rough="" index1="1" platingthickness=""/>
+        <via materialname="PERFECT_CONDUCTOR" processRole="4" platingenabled="0" layer="7" subtype="0" platingthicknessunit="micron" precedence="0" index2="3" platingdielectricmaterial="AIR" rough="" index1="0" platingthickness=""/>
+    </vias>
+    <substrates/>
+</SubstrateModel>

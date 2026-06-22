@@ -1,0 +1,42 @@
+; Top Design: "exam_lib:cell_1:schematic"
+; Netlisted using Hierarchy Policy: "Standard"
+
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="exam_lib:cell_1:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
+MLIN2:TL1  N__1 N__4 Subst="MSub1" W=0.667927 mm L=33.699300 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL5  N__4 N__20 Subst="MSub1" W=.208400 mm L=17.171500 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL6  N__20 N__13 Subst="MSub1" W=0.208400 mm L=51.514600 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL9  N__5 N__0 Subst="MSub1" W=0.667927 mm L=11.233100 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+model MSub1 MSUB H=1.6 mm Er=4.6 Mur=1 Cond=4.1E+7 Hu=3.93701e+34 mil T=.035 mil TanD=.0023 Rough=0 mil DielectricLossModel=1 FreqForEpsrTanD=1.0 GHz LowFreqForTanD=1.0 kHz HighFreqForTanD=1.0 THz RoughnessModel=2 
+S_Param:SP1 CalcS=yes CalcY=no CalcZ=no GroupDelayAperture=1e-4 FreqConversion=no FreqConversionPort=1 StatusLevel=2 CalcNoise=no SortNoise=0 BandwidthForNoise=1.0 Hz DevOpPtLevel=0 SPSS_WSP=yes \
+SweepVar="freq" SweepPlan="SP1_stim" OutputPlan="SP1_Output" 
+
+SweepPlan: SP1_stim Start=2.5 GHz Stop=2.5 GHz Step=1 GHz 
+
+OutputPlan:SP1_Output \
+      Type="Output" \
+      UseEquationNestLevel=yes \
+      EquationNestLevel=2 \
+      UseSavedEquationNestLevel=yes \
+      SavedEquationNestLevel=2
+
+#load "python","LinearCollapse"
+Component Module="LinearCollapse" Type="ModelExtractor" NetworkRepresentation=2
+MLIN2:TL31  N__19 N__22 Subst="MSub1" W=0.667927 mm L=33.699300 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL32  N__20 N__17 Subst="MSub1" W=0.667927 mm L=33.699300 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL33  N__13 N__5 Subst="MSub1" W=0.667927 mm L=33.699300 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL34  N__11 N__12 Subst="MSub1" W=0.667927 mm L=33.699300 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL35  N__3 N__18 Subst="MSub1" W=0.667927 mm L=33.699300 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL36  N__10 N__6 Subst="MSub1" W=0.667927 mm L=33.699300 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL37  N__21 N__0 Subst="MSub1" W=0.667927 mm L=33.699300 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL43  N__21 N__10 Subst="MSub1" W=0.208400 mm L=51.514600 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL44  N__22 N__13 Subst="MSub1" W=.208400 mm L=17.171500 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL45  N__12 N__21 Subst="MSub1" W=.208400 mm L=17.171500 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL47  N__12 N__18 Subst="MSub1" W=.208400 mm L=17.171500 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL48  N__4 N__22 Subst="MSub1" W=.208400 mm L=17.171500 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL49  N__18 N__10 Subst="MSub1" W=.208400 mm L=17.171500 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+Port:TermG1  N__1 0 Num=1 Z=100 Ohm Noise=yes 
+Port:TermG2  N__6 0 Num=2 Z=100 Ohm Noise=yes 
+Port:TermG3  N__17 0 Num=3 Z=100 Ohm Noise=yes 
+Port:TermG4  N__19 0 Num=4 Z=100 Ohm Noise=yes 
+Port:TermG5  N__11 0 Num=5 Z=100 Ohm Noise=yes 
+Port:TermG6  N__3 0 Num=6 Z=100 Ohm Noise=yes 

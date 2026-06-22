@@ -1,0 +1,15 @@
+<!DOCTYPE Technology>
+<Lpp_List>
+    <LPP visible="1" line="0" fill="18" rgb="16776960" alpha="128" protect="0" purpose="drawing" mode="2" layer="M2"/>
+    <LPP visible="1" line="0" fill="18" rgb="16731308" alpha="128" protect="0" purpose="drawing" mode="2" layer="M2_M3"/>
+    <LPP visible="1" line="0" fill="18" rgb="65280" alpha="128" protect="0" purpose="drawing" mode="2" layer="M3"/>
+    <LPP visible="1" line="0" fill="18" rgb="16755200" alpha="128" protect="0" purpose="drawing" mode="2" layer="boardBound"/>
+    <LPP visible="1" line="0" fill="18" rgb="255" alpha="128" protect="0" purpose="drawing" mode="2" layer="cond2"/>
+    <LPP visible="1" line="0" fill="18" rgb="16711680" alpha="128" protect="0" purpose="drawing" mode="2" layer="cond"/>
+    <LPP visible="1" line="0" fill="18" rgb="11141375" alpha="128" protect="0" purpose="drawing" mode="2" layer="cond_cond2"/>
+    <LPP visible="1" line="0" fill="18" rgb="16777215" alpha="128" protect="0" purpose="drawing" mode="2" layer="scratch"/>
+    <LPP visible="1" line="0" fill="18" rgb="16773083" alpha="255" protect="0" purpose="drawing" mode="2" layer="silk_screen2"/>
+    <LPP visible="1" line="0" fill="18" rgb="16773083" alpha="255" protect="0" purpose="drawing" mode="2" layer="silk_screen"/>
+    <LPP visible="1" line="0" fill="18" rgb="13027014" alpha="128" protect="0" purpose="drawing" mode="2" layer="silkscreenBottom"/>
+    <LPP visible="1" line="0" fill="18" rgb="16777215" alpha="128" protect="0" purpose="drawing" mode="2" layer="silkscreenTop"/>
+</Lpp_List>

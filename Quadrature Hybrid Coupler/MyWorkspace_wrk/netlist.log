@@ -1,0 +1,30 @@
+; Top Design: "MyLibrary_lib:5_degrees_task:schematic"
+; Netlisted using Hierarchy Policy: "Standard"
+
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="MyLibrary_lib:5_degrees_task:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
+Port:TermG1  N__0 0 Num=1 Z=50 Ohm Noise=yes 
+Port:TermG2  N__1 0 Num=2 Z=50 Ohm Noise=yes 
+TLIN:TL1  N__0 N__17 Z=50.0 Ohm E=20 F=1.5 GHz 
+TLIN:TL2  N__17 N__19 Z=35.35 Ohm E=90 F=1.5 GHz 
+TLIN:TL3  N__19 N__1 Z=50.0 Ohm E=20 F=1.5 GHz 
+TLIN:TL4  N__2 N__16 Z=50.0 Ohm E=20 F=1.5 GHz 
+TLIN:TL5  N__16 N__18 Z=35.35 Ohm E=90 F=1.5 GHz 
+TLIN:TL6  N__18 N__3 Z=50.0 Ohm E=20 F=1.5 GHz 
+TLIN:TL7  N__19 N__18 Z=50.0 Ohm E=90 F=1.5 GHz 
+TLIN:TL8  N__17 N__16 Z=50.0 Ohm E=90 F=1.5 GHz 
+S_Param:SP1 CalcS=yes CalcY=no CalcZ=no GroupDelayAperture=1e-4 FreqConversion=no FreqConversionPort=1 StatusLevel=2 CalcNoise=no SortNoise=0 BandwidthForNoise=1.0 Hz DevOpPtLevel=0 SPSS_WSP=yes \
+SweepVar="freq" SweepPlan="SP1_stim" OutputPlan="SP1_Output" 
+
+SweepPlan: SP1_stim Start=1.0 GHz Stop=2 GHz Step=1 GHz 
+
+OutputPlan:SP1_Output \
+      Type="Output" \
+      UseEquationNestLevel=yes \
+      EquationNestLevel=2 \
+      UseSavedEquationNestLevel=yes \
+      SavedEquationNestLevel=2
+
+#load "python","LinearCollapse"
+Component Module="LinearCollapse" Type="ModelExtractor" NetworkRepresentation=2
+Port:TermG3  N__3 0 Num=3 Z=50 Ohm Noise=yes 
+Port:TermG4  N__2 0 Num=4 Z=50 Ohm Noise=yes 

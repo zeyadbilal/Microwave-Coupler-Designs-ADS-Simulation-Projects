@@ -1,0 +1,17 @@
+
+hpeesofsim (*) 571.shp Nov  8 2022, MINT version 5
+    (64-bit windows built: Wed Nov 09, 2022 05:38:21 +0000)
+
+
+***** Simulation started at Thu May 14 00:45:02 2026
+      Running on host: "ZEYAD"
+      In Directory: "C:\Users\zeyad\Downloads\waves\exam\data"
+      Process ID: 16588
+
+
+SP SP1[1] <exam_lib:cell_1:schematic>   freq=2.5 GHz
+
+
+Resource usage:
+  Total stopwatch time     =     1.20 seconds.
+
